@@ -1,17 +1,11 @@
 {
-  "title": "Yesterday's Girl",
+  "title": "Sweet and Easy",
   "artist": "Brightons",
   "album": "The Last Good Summer",
   "type": "Latest Single",
-  "cover": "images/covers/brightons-yesterdays-girl-cover.png",
-  "image": "images/covers/brightons-yesterdays-girl-cover.png",
-  "audio": "https://www.dropbox.com/scl/fi/q5y6ly4jo82f5f0a6wmpx/brightons-yesterdays-girl-mp3.mp3?rlkey=4zf0wqtnhfxass2xr1mcrjlnx&raw=1",
-  "audioSrc": "https://www.dropbox.com/scl/fi/q5y6ly4jo82f5f0a6wmpx/brightons-yesterdays-girl-mp3.mp3?rlkey=4zf0wqtnhfxass2xr1mcrjlnx&raw=1",
-  "videos": [
-    {
-      "youtube": "https://youtu.be/smE2f1v082g?si=xZpl4z_pvnYSUV2p",
-      "title": "Official Video",
-      "order": 1
-    }
-  ]
+  "cover": "images/covers/brightons-sweet-and-easy-cover.png",
+  "image": "images/covers/brightons-sweet-and-easy-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/d209z9i86p4iz5iu9yv0j/brightons-sweet-and-easy-MP3-mastered.mp3?rlkey=1gx3ewnmzijj3ufb1rhauw3g8&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/d209z9i86p4iz5iu9yv0j/brightons-sweet-and-easy-MP3-mastered.mp3?rlkey=1gx3ewnmzijj3ufb1rhauw3g8&raw=1",
+  "videos": []
 }

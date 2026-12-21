@@ -168,7 +168,7 @@
     "album": "The Last Good Summer",
     "trackNumber": 8,
     "albumOrder": 8,
-    "albumCover": "",
+    "albumCover": "images/covers/brightons-the-last-good-summer-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/brightons-i-freeze-cover.png",
@@ -179,17 +179,21 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "brightons-i-let-you-leave",
-    "num": "01",
+    "num": "09",
     "title": "I Let You Leave",
     "artist": "Brightons",
     "album": "The Last Good Summer",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 9,
+    "albumOrder": 9,
+    "albumCover": "images/covers/brightons-the-last-good-summer-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/brightons-i-let-you-leave-cover.png",
@@ -200,17 +204,21 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "brightons-sweet-and-easy",
-    "num": "01",
+    "num": "10",
     "title": "Sweet and Easy",
     "artist": "Brightons",
     "album": "The Last Good Summer",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 10,
+    "albumOrder": 10,
+    "albumCover": "images/covers/brightons-the-last-good-summer-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/brightons-sweet-and-easy-cover.png",
@@ -221,6 +229,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
